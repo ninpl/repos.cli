@@ -1,5 +1,5 @@
 # Recopilación Repositorios
-Recopilación de los repositorios 31/12/2026  .
+Recopilación de los repositorios 2/1/2027  .
 
 ---
 [![trunk](https://github.com/MoonAntonio/rec.repos/blob/master/res/unity.png?raw=true)](https://github.com/MoonAntonio/rec.repos/blob/master/doc/READMEunity.md)
